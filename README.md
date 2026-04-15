@@ -144,7 +144,7 @@ See [CHANGELOG.md](./CHANGELOG.md).
 
 ## License
 
-MIT © 2025 Timothy Nishimura.
+MIT © 2026 Timothy Nishimura.
 Core coordinate math ported from
 [dat-ng/ar-location-based-android](https://github.com/dat-ng/ar-location-based-android)
-© 2017 Dat Nguyen, also MIT licensed.
+© 2019 Dat Nguyen, also MIT licensed.
