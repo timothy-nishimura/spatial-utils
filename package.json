@@ -1,0 +1,30 @@
+{
+  "name": "spatial-utils",
+  "version": "1.0.0",
+  "description": "WGS-84 / ECEF / ENU navigation utilities with Plus Code encoding. Lightweight, dependency-free, ESM.",
+  "type": "module",
+  "exports": "./index.js",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "wgs84",
+    "ecef",
+    "enu",
+    "navigation",
+    "geospatial",
+    "plus-code",
+    "open-location-code",
+    "ar",
+    "gps",
+    "coordinate"
+  ],
+  "author": "Timothy Nishimura (https://github.com/timothy-nishimura)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
